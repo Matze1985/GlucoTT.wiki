@@ -1,4 +1,4 @@
-Please set in your app settings in Nightscout the following settings, for full functionality:
+Please set in your app settings the following settings, for full functionality:
 * `DISPLAY_UNITS `= `mmol` or `mg/dl`
 * `ALARM_HIGH` and `ALARM_LOW` = `mg/dl value`
 
