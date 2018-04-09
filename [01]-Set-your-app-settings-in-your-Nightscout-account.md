@@ -1,10 +1,13 @@
 Please set in your app settings the following configurations, for full functionality:
-* `DISPLAY_UNITS `= `mmol` or `mg/dl`
-* `ALARM_HIGH` and `ALARM_LOW` = `mg/dl value`
+## `DISPLAY_UNITS`
+`mmol` or `mg/dl`
+## `ALARM_HIGH` and `ALARM_LOW`
+`mg/dl value`
 
-or
+### or
 
-* `ALARM_URGENT_HIGH` and `ALARM_URGENT_LOW` = `mg/dl value`
+## `ALARM_URGENT_HIGH` and `ALARM_URGENT_LOW`
+`mg/dl value`
 
 If you do not set the application settings, you will not see any icons
 
