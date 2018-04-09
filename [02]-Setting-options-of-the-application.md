@@ -1,22 +1,22 @@
-Description of the application settings
+# Description of the application settings
 
 ![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_4.PNG)
 
-# Nightscout
+## Nightscout
 * Set a valid Nightscout URL for reading glucose values
 
-# Desktop width/height
+## Desktop width/height
 * Define the display position of the tooltip
 
-# Options
-## Autostart
+## Options
+### Autostart
 * Tooltip starts at startup
 * Set `1` for on or `4` for off
 
-## Update
+### Update
 * Check for app update
 * Set `1` for on or `4` for off
 
-## TTS
+### TTS 
 * Read glucose values every zero minutes (Text-To-Speech)
 * Set `1` for on or `4` for off
