@@ -11,7 +11,7 @@ Description of the application settings
 
 ## Options
 ### Autostart
-* Tooltip starts at startup
+* Startup option for tooltip
 * Set `1` for on or `4` for off
 
 ### Update
