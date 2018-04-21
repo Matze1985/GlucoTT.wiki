@@ -13,15 +13,19 @@ Description of the application settings
 ### Autostart
 * Startup option for tooltip
 * Set `1` for on or `4` for off
+* Standard is `1`
 
 ### Update
 * Check for app update
 * Set `1` for on or `4` for off
+* Standard is `1`
 
 ### TTS 
 * Read glucose values every zero minutes (Text-To-Speech)
 * Set `1` for on or `4` for off
+* Standard is `4`
 
 ### Play alarm
 * Play alarm of low or high glucose values (tada.wav from windows media folder)
 * Set `1` for on or `4` for off
+* Standard is `4`
