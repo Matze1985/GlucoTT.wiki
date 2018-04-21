@@ -21,3 +21,7 @@ Description of the application settings
 ### TTS 
 * Read glucose values every zero minutes (Text-To-Speech)
 * Set `1` for on or `4` for off
+
+### Play alarm
+* Play alarm of low or high glucose levels (tada.wav from windows media folder)
+* Set `1` for on or `4` for off
