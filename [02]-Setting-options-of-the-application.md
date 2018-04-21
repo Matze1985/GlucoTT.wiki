@@ -27,5 +27,6 @@ Description of the application settings
 
 ### Play alarm
 * Play alarm of low or high glucose values (tada.wav from windows media folder)
+* Alarm works when deposited in Nightscout
 * Set `1` for on or `4` for off
 * Standard is `4`
