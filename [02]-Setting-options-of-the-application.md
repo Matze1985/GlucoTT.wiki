@@ -23,5 +23,5 @@ Description of the application settings
 * Set `1` for on or `4` for off
 
 ### Play alarm
-* Play alarm of low or high glucose levels (tada.wav from windows media folder)
+* Play alarm of low or high glucose values (tada.wav from windows media folder)
 * Set `1` for on or `4` for off
