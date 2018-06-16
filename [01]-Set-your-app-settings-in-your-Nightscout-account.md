@@ -1,12 +1,12 @@
 Please set in your app settings the following configurations, for full functionality:
 ## `DISPLAY_UNITS`
 * Set `mmol` or `mg/dl`
-## `ALARM_HIGH` and `ALARM_LOW`
+## `BG_HIGH` and `BG_LOW`
 * Set `mg/dl value`
 
 ### or
 
-## `ALARM_URGENT_HIGH` and `ALARM_URGENT_LOW`
+## `BG_TARGET_BOTTOM` and `BG_TARGET_TOP`
 * Set `mg/dl value`
 
 If you do not set the application settings, you will not see any icons
