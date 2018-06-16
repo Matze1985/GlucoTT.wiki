@@ -30,4 +30,4 @@ Description of the application settings
 * Alarm works when deposited in Nightscout
 * Set `1` for on or `4` for off
 * Standard is `4`
-* Alarm works with `BG_TARGET_BOTTOM` & `BG_TARGET_TOP` or with `BG_HIGH` & `BG_LOW`
+* Add in app settings `BG_TARGET_BOTTOM` & `BG_TARGET_TOP` or with `BG_HIGH` & `BG_LOW`
