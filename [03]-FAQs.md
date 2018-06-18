@@ -5,3 +5,14 @@
 * I will handle this issue here: [False positive reports to antivirus vendors for whitelisting](/Matze1985/GlucoTT/issues/8)
 * GlucoTT does not track, spy or read user data
 * I give later false positive reports to antivirus vendors for whitelisting
+
+## Why do I see a mistake with "X"?
+![Example 4](https://github.com/Matze1985/GlucoTT/blob/master/Screenshots/Example_5.PNG)
+
+This is where the general connection to Nightscout is checked
+
+Be checked: 
+* "units"
+* "current glucose value"
+
+If this error occurs, please check your Nightscout page
