@@ -12,7 +12,7 @@
 This is where the general connection to Nightscout is checked
 
 Be checked: 
-* "units"
-* "current glucose value"
+* units
+* current glucose value
 
 If this error occurs, please check your Nightscout page
