@@ -31,3 +31,8 @@ Description of the application settings
 * Alarm works when deposited in Nightscout
 * Set `1` for on or `4` for off
 * Standard is `4`
+
+### Update-Check for cgm-remote-monitor
+* For deactivated option as input default user set `GitHub-Account`
+* For activated option set your GitHub username
+* The update check for the branch is automatically
