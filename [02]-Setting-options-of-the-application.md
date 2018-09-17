@@ -33,7 +33,7 @@ Description of the application settings
 * Standard is `4`
 
 ### Update-Check for cgm-remote-monitor
-* The update check takes place at the startup and after saving the settings
+* The update check takes place every interval glucose readings
 * For deactivated option as input default user set `GitHub-Account`
 * For activated option set your GitHub username
 * The update check for the branch is automatically
