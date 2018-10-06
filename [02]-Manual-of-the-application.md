@@ -1,10 +1,11 @@
 # Application settings
 Description of the application settings
-![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_4.PNG)
 
 ## GUI settings:
 * Close GUI with <kbd>Esc</kbd> 
 * Save settings with Close GUI with <kbd>Enter</kbd> 
+
+![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_4.PNG)
 
 ## Nightscout
 * Set a valid Nightscout URL for reading glucose values
@@ -40,3 +41,10 @@ Description of the application settings
 * For deactivated option as input default user set `GitHub-Account`
 * For activated option set your GitHub username
 * The update check for the branch is automatically
+
+# TrayItems
+## Hotkeys
+* <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>n</kbd> = Open Nightscout page
+* <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>s</kbd> = Open Settings
+* <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>h</kbd> = Open Wiki
+* <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>e</kbd> = Close application
