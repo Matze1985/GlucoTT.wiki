@@ -42,7 +42,7 @@ Description of the application settings
 * For activated option set your GitHub username
 * The update check for the branch is automatically
 
-# TrayItems
+# TrayMenu
 ## Hotkeys
 * <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>n</kbd> = Open Nightscout page
 * <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>s</kbd> = Open Settings
