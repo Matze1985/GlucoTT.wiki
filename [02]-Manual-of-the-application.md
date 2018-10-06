@@ -35,6 +35,9 @@ Description of the application settings
 * Alarm works when deposited in Nightscout
 * Set `1` for on or `4` for off
 * Standard is `4`
+* If you do not set a alarm by Nightscout, you will not see any icons
+
+![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_3.PNG)
 
 ### Update-Check for cgm-remote-monitor
 * The update check takes place every interval glucose readings
