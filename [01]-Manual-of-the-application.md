@@ -3,7 +3,7 @@ Description of the application settings
 
 ## GUI settings:
 * Close GUI with <kbd>Esc</kbd> 
-* Save settings with Close GUI with <kbd>Enter</kbd> 
+* Save settings with <kbd>Enter</kbd> 
 
 ![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_4.PNG)
 
