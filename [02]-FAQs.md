@@ -16,3 +16,7 @@ Be checked:
 * current glucose value
 
 If this error occurs, please check your Nightscout page
+
+## Why is only one upload method supported?
+* GlucoTT checks all incoming glucose values via the following API (api/v1/entries/sgv?count=2)
+* For example xDrip+: Please use one Cloud-Upload method under settings
