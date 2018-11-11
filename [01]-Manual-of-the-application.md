@@ -39,11 +39,11 @@ Description of the application settings
 
 ![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_3.PNG)
 
-### Update-Check for cgm-remote-monitor
+### GitHub-Nightscout-Update
 * The update check takes place every interval glucose readings
-* For deactivated option as input default user set `GitHub-Account`
-* For activated option set your GitHub username
-* The update check for the branch is automatically
+* Set `1` for on or `4` for off
+* For activated option set a valid GitHub-User
+* The update check for the `dev` and `master` branch is automatically
 
 # TrayMenu
 ## Hotkeys
