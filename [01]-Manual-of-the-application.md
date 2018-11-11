@@ -9,6 +9,7 @@ Description of the application settings
 
 ## Nightscout
 * Set a valid Nightscout URL for reading glucose values
+* No upper case in url allowed
 
 ## Desktop width/height
 * Define the display position of the tooltip
@@ -42,7 +43,7 @@ Description of the application settings
 ### GitHub-Nightscout-Update
 * The update check takes place every interval glucose readings
 * Set `1` for on or `4` for off
-* For activated option set a valid GitHub-User
+* For activated option set a valid `GitHub-User`
 * The update check for the `dev` and `master` branch is automatically
 
 # TrayMenu
