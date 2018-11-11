@@ -18,5 +18,6 @@ Be checked:
 If this error occurs, please check your Nightscout page
 
 ## Why is only one upload method supported?
+![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_6.PNG)
 * GlucoTT checks all incoming glucose values via the following API (api/v1/entries/sgv?count=2)
 * For example xDrip+: Please use one Cloud-Upload method under settings
