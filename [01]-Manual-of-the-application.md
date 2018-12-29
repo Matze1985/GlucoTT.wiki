@@ -32,7 +32,7 @@ Description of the application settings
 
 ### Play alarm
 * For fully working option add in your Azure or Heroku app settings: `BG_TARGET_BOTTOM` & `BG_TARGET_TOP` or `BG_HIGH` & `BG_LOW` with a mg/dl value
-* Play alarm of low or high glucose values (tada.wav from windows media folder)
+* Play alarm of low or high glucose values (alarm.mp3 from Nightscout)
 * Alarm works when deposited in Nightscout
 * Set `1` for on or `4` for off
 * Standard is `4`
