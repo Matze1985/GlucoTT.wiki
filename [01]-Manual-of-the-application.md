@@ -41,7 +41,7 @@ Description of the application settings
 ![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_3.PNG)
 
 ### GitHub-Nightscout-Update
-* The update check takes place every interval glucose readings
+* The update takes about 60 seconds glucose readings
 * Set `1` for on or `4` for off
 * For activated option set a valid `GitHub-User`
 * The update check for the `dev` and `master` branch is automatically
