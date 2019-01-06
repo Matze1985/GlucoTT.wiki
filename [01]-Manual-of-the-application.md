@@ -30,6 +30,11 @@ Description of the application settings
 * Set `1` for on or `4` for off
 * Standard is `4`
 
+### Log 
+* Debug environment saved in the script folder as `GlucoTT.log`
+* Set `1` for on or `4` for off
+* Standard is `4`
+
 ### Play alarm
 * For fully working option add in your Azure or Heroku app settings: `BG_TARGET_BOTTOM` & `BG_TARGET_TOP` or `BG_HIGH` & `BG_LOW` with a mg/dl value
 * Play alarm of low or high glucose values (alarm.mp3 from Nightscout)
