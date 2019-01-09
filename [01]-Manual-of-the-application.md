@@ -31,7 +31,7 @@ Description of the application settings
 * Standard is `4`
 
 ### Log 
-* Debug environment, saved in the script folder as `GlucoTT.log`
+* Debug environment, saved in the script folder as `GlucoTT_YEAR-MON-MDAY.log`
 * Set `1` for on or `4` for off
 * Standard is `4`
 
