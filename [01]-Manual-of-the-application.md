@@ -31,7 +31,7 @@ Description of the application settings
 * Standard is `4`
 
 ### Log 
-* Debug environment, saved @DesktopDir with the file name `GlucoTT@Debug.log`
+* Debug environment, saved `@DesktopDir` with the file name `GlucoTT@Debug.log`
 * Set `1` for on or `4` for off
 * Standard is `4`
 
