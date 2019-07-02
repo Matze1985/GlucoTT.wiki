@@ -43,6 +43,10 @@ Description of the application settings
 * Standard is `4`
 * If you do not set a alarm by Nightscout, you will not see any icons
 
+### TrayTip
+* Use a traytip instead of a tooltip
+* Set `1` for on or `4` for off
+
 ![](https://raw.githubusercontent.com/Matze1985/GlucoTT/master/Screenshots/Example_3.PNG)
 
 ### GitHub-Nightscout-Update
