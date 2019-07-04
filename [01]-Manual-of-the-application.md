@@ -48,6 +48,7 @@ Description of the application settings
 ### TrayTip
 * Use a traytip instead of a tooltip
 * Set `1` for on or `4` for off
+* Config var `CUSTOM_TITLE` can use for a TrayTip title
 
 ### GitHub-Nightscout-Update
 * The update takes about 60 seconds glucose readings
