@@ -56,6 +56,11 @@ Description of the application settings
 * For activated option set a valid `GitHub-User`
 * The update check for the `dev` and `master` branch is automatically
 
+### Nightscout-Token
+* Enable or disable Token of Nightscout (API-SECRET)
+* Set `1` for on or `4` for off
+* Standard is `4`
+
 # TrayMenu
 ## Hotkeys
 * <kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>n</kbd> = Open Nightscout page
