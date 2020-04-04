@@ -58,6 +58,7 @@ Description of the application settings
 
 ### Nightscout-Token
 * Enable or disable Token of Nightscout (API-SECRET)
+* In the input field set the token
 * Set `1` for on or `4` for off
 * Standard is `4`
 
